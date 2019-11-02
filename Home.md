@@ -1,4 +1,4 @@
-<h1><b><i>Unofficial DirectX Texture Converter (2017) Backup</i></b></h1>
+<h1><b><i>Unofficial DirectX Texture Converter (2017) Backup Page Wiki</i></b></h1>
 <p>
 <p><b>I am not the author. This is just an unofficial backup for modders.</b> You will probably find much more updated information from <a href=https://github.com/microsoft/DirectXTex><b>the source of these executables</b></a>.
 <p>
